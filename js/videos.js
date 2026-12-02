@@ -10,6 +10,11 @@
         https://vimeo.com/XXXXXXXXXX
         https://vimeo.com/XXXXXXXXXX/XXXXXXXXXX (private/unlisted link)
    3. Set "title" and (optionally) "description".
+      Scheduled (not yet public) episode? Also add
+        premiere: "2026-12-03T15:30:00-05:00",   (release time, Eastern)
+        thumbnail: "images/your-thumbnail.jpg",
+      The card shows the thumbnail with a "Premieres ..." badge until then,
+      and switches to the player automatically at release time.
    4. Save the file, commit, and push — Vercel will redeploy automatically.
 
    Leave the array empty ( VIDEOS = []; ) and the site will show a friendly
@@ -17,6 +22,15 @@
    ========================================================================== */
 
 const VIDEOS = [
+   {
+      title: "Ep. 3: Steve Emt — UConn Walk-On to Team USA Paralympian",
+      url: "https://youtu.be/05duCIUsyaU",
+      description: "UConn walk-on Steve Emt was paralyzed in a 1995 drunk-driving crash. He tells Kara how he went from rock bottom to three Paralympic Games with Team USA wheelchair curling.",
+      // Until this time the card shows the thumbnail + a "Premieres" badge
+      // instead of the (still private) YouTube player. Then it swaps itself.
+      premiere: "2026-12-03T15:30:00-05:00",
+      thumbnail: "images/ep3-steve-emt.jpg",
+   },
    {
       title: "Ep. 2: The Mighty Ruthie — Ruthie Bolton",
       url: "https://youtu.be/XCwV9wQgkCo",

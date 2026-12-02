@@ -74,8 +74,15 @@ function renderVideos() {
         const ytId = getYouTubeId(v.url);
         const vimeoEmbed = !ytId ? getVimeoEmbed(v.url) : null;
 
+        const premiereAt = v.premiere ? new Date(v.premiere) : null;
+        const upcoming = premiereAt && !isNaN(premiereAt) && premiereAt > new Date();
+
                                   let embed;
-        if (ytId) {
+        if (upcoming) {
+                const when = premiereAt.toLocaleString('en-US', { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' }) + ' ET';
+                const img = v.thumbnail ? '<img src="' + v.thumbnail + '" alt="' + escapeHtml(v.title || 'Upcoming episode') + '" loading="lazy">' : '';
+                embed = '<a class="video-upcoming" href="' + v.url + '" target="_blank" rel="noopener">' + img + '<span class="video-premiere-badge">Premieres ' + escapeHtml(when) + '</span></a>';
+        } else if (ytId) {
                 embed = '<iframe src="https://www.youtube.com/embed/' + ytId + '" title="' + escapeHtml(v.title || 'Episode') + '" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
         } else if (vimeoEmbed) {
                 embed = '<iframe src="' + vimeoEmbed + '" title="' + escapeHtml(v.title || 'Episode') + '" frameborder="0" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; clipboard-write" allowfullscreen></iframe>';
