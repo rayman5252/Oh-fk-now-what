@@ -12,7 +12,8 @@ Website for the podcast "Oh F*ck, Now What?" with Kara Wolters, about navigating
 Episode videos are listed in `js/videos.js`. Add new episodes there.
 - Ep. 1: Kelly Schumacher
 - Ep. 2: Ruthie Bolton
-- Ep. 3: Steve Emt (premieres Thu Dec 3 2026, 3:30 PM ET)
+- Ep. 3: Steve Emt
+- Ep. 4: Rachael Sporn (premieres Thu Dec 10 2026, 3:30 PM ET)
 - Scheduled episodes: give the entry `premiere` (ISO time) + `thumbnail`. Until then the card shows the thumbnail with a gold "Premieres …" badge instead of the private YouTube player, then swaps itself to the player (on page load after that time).
 
 ## Hosting
@@ -25,5 +26,6 @@ Ray keeps hosting lean across his sites (he's at his Vercel plan limit). Don't a
 - Ray works on two computers. At the start of a session, `git pull` before touching anything; push when done.
 
 ## Current state / where we left off
+- 2026-12-10: added Ep. 4 Rachael Sporn (youtu.be/ZeL_ROPugv8) to the top of `js/videos.js` with premiere 2026-12-10 3:30 PM ET and thumbnail `images/ep4-rachael-sporn.jpg` (resized to 1280x720 to keep the repo lean). Nothing half-done.
 - 2026-12-02: added Ep. 3 Steve Emt (youtu.be/05duCIUsyaU) to the top of `js/videos.js` with premiere support (new `premiere`/`thumbnail` fields in `js/main.js`, badge style in `css/style.css`, thumbnail `images/ep3-steve-emt.jpg`). Nothing half-done; the `premiere` line can be left in after release, it's ignored once the time passes.
 - Earlier: added full episodes 1 and 2.

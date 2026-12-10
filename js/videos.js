@@ -23,6 +23,13 @@
 
 const VIDEOS = [
    {
+      title: "Ep. 4: Rachael Sporn — She Lost Olympic Gold to Kara at Home in Sydney. Is She Still Sore?",
+      url: "https://youtu.be/ZeL_ROPugv8",
+      description: "Australian Opals legend Rachael Sporn: three Olympic medals, 304 games for Australia, the WNBL's all-time leader in points and rebounds, and three seasons with the WNBA's Detroit Shock. Kara takes the podcast Down Under to talk Sydney 2000 and life after the final buzzer.",
+      premiere: "2026-12-10T15:30:00-05:00",
+      thumbnail: "images/ep4-rachael-sporn.jpg",
+   },
+   {
       title: "Ep. 3: Steve Emt — UConn Walk-On to Team USA Paralympian",
       url: "https://youtu.be/05duCIUsyaU",
       description: "UConn walk-on Steve Emt was paralyzed in a 1995 drunk-driving crash. He tells Kara how he went from rock bottom to three Paralympic Games with Team USA wheelchair curling.",
