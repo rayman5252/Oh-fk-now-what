@@ -23,6 +23,13 @@
 
 const VIDEOS = [
    {
+      title: "Ep. 5: Kerry Waller of Courtside Coffee Catch-up — Hoops, Hugh Jackman & How Do You Say Kara?",
+      url: "https://youtu.be/go-ddX5IBBQ",
+      description: "Kara goes down under (again) for a crossover with Kerry Waller of Courtside Coffee Catch-up. Hoops, life, Oh F*ck Now What moments, Hugh Jackman, and the big question: how do you pronounce Kara?",
+      premiere: "2026-12-17T15:00:00-05:00",
+      thumbnail: "images/ep5-courtside-coffee-catch-up.jpg",
+   },
+   {
       title: "Ep. 4: Rachael Sporn — She Lost Olympic Gold to Kara at Home in Sydney. Is She Still Sore?",
       url: "https://youtu.be/ZeL_ROPugv8",
       description: "Australian Opals legend Rachael Sporn: three Olympic medals, 304 games for Australia, the WNBL's all-time leader in points and rebounds, and three seasons with the WNBA's Detroit Shock. Kara takes the podcast Down Under to talk Sydney 2000 and life after the final buzzer.",
